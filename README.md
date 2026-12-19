@@ -6,10 +6,10 @@ This is Volume 1 of Richard Francis Burton’s unexpurgated Arabian Nights, also
 
 ## Download
 
-- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.epub) for phones, computers, and most reading apps.
-- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
+- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.epub) for phones, computers, and most reading apps.
+- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1/releases/download/v1.1.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
 
-The same files are in this repository. Click a note number to open the note, then use the return mark to go back to the sentence.
+The same files are in this repository. The contents list opens with Burton’s tales, and each night from the First Night through the Thirty-fourth Night sits under the tale where it begins. Poems are set so each verse stays readable on a phone or a Kobo. Click a note number to open the note, then use the return mark to go back to the sentence.
 
 ## What is in Volume 1
 
@@ -17,7 +17,7 @@ Volume 1 contains Burton’s foreword and the frame story of King Shahryar and S
 
 ## Notes
 
-One marker in the source, note 494, has no matching note, so that marker is left as plain text. One note with no marker in the text is kept at the end, under “Notes without a reference in the text.”
+All 699 notes are linked. A note number opens the note at the end of that section, and the return mark goes back to the sentence.
 
 ## Other volumes
 
