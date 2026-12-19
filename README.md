@@ -2,26 +2,39 @@
 
 ![Cover of The Book of the Thousand Nights and a Night, Volume 1](cover.jpg)
 
-Richard Francis Burton’s unexpurgated translation of *The Book of the Thousand Nights and a Night*, Volume 1. This is the 1885 text, with Burton’s notes linked to the passages they explain.
+This is Volume 1 of Richard Francis Burton’s unexpurgated Arabian Nights, also called the 1001 Nights and One Thousand and One Nights. Burton’s title is The Book of the Thousand Nights and a Night. The text is the 1885 translation, with his notes linked to the passages they explain.
 
-Most digital copies of the Nights leave the notes as plain markers, or drop them. In these files a note number opens the note, and the note returns to the sentence.
+## Download
 
-## Files
+- [EPUB](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.epub) for phones, computers, and most reading apps.
+- [Kobo edition](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1/releases/download/v1.0.0/The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
 
-- `The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.epub` — standard EPUB, for phones, computers, and most reading apps.
-- `The-Book-of-the-Thousand-Nights-and-a-Night-Vol-1.kepub.epub` — Kobo edition. Copy this file onto a Kobo. The `.kepub.epub` name is the form the Kobo reads as a KEPUB.
-
-Both files carry the cover above.
+The same files are in this repository. Click a note number to open the note, then use the return mark to go back to the sentence.
 
 ## What is in Volume 1
 
-Volume 1 opens with Burton’s foreword and the frame story of King Shahryar and Shahrazad. It includes the tales that follow from that frame, through the Hunchback cycle and the Barber’s tales, and ends with the close of the Tailor’s tale.
-
-This repository is Volume 1 only.
+Volume 1 contains Burton’s foreword and the frame story of King Shahryar and Shahrazad, then the Trader and the Jinni, the Fisherman and the Jinni, the Porter and the Three Ladies of Baghdad, the Three Apples, the Hunchback, and the Barber’s tales, ending with the Tailor’s tale.
 
 ## Notes
 
-Burton’s notes are part of the book. They gloss Arabic words, customs, places, and the sources of the tales. One marker in the source, note 494, has no matching note, so that marker is left as plain text. One note with no marker in the text is kept at the end, under “Notes without a reference in the text.”
+One marker in the source, note 494, has no matching note, so that marker is left as plain text. One note with no marker in the text is kept at the end, under “Notes without a reference in the text.”
+
+## Other volumes
+
+- [Volume 1](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1)
+- [Volume 2](https://github.com/downeasternman/thousand-nights-and-a-night-vol-2)
+- [Volume 3](https://github.com/downeasternman/thousand-nights-and-a-night-vol-3)
+- [Volume 4](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4)
+- [Volume 5](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5)
+- [Volume 6](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6)
+- [Volume 7](https://github.com/downeasternman/thousand-nights-and-a-night-vol-7)
+- [All Burton editions](https://downeasternman.github.io/burton-editions/)
+
+## Support this edition
+
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 8–10 of the Nights and prepare the Pilgrimage as two volumes.
+
+If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
 ## Rights
 
