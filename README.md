@@ -21,18 +21,18 @@ All 699 notes are linked. A note number opens the note at the end of that sectio
 
 ## Other volumes
 
-- [Volume 1](https://github.com/downeasternman/thousand-nights-and-a-night-vol-1)
 - [Volume 2](https://github.com/downeasternman/thousand-nights-and-a-night-vol-2)
 - [Volume 3](https://github.com/downeasternman/thousand-nights-and-a-night-vol-3)
 - [Volume 4](https://github.com/downeasternman/thousand-nights-and-a-night-vol-4)
 - [Volume 5](https://github.com/downeasternman/thousand-nights-and-a-night-vol-5)
 - [Volume 6](https://github.com/downeasternman/thousand-nights-and-a-night-vol-6)
 - [Volume 7](https://github.com/downeasternman/thousand-nights-and-a-night-vol-7)
+- [Volume 8](https://github.com/downeasternman/thousand-nights-and-a-night-vol-8)
 - [All Burton editions](https://downeasternman.github.io/burton-editions/)
 
 ## Support this edition
 
-If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 8–10 of the Nights and prepare the Pilgrimage as two volumes.
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights and prepare the Pilgrimage as two volumes.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
